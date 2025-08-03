@@ -1,0 +1,25 @@
+*{
+    background-image: linear-gradient(to Left, rgb(245, 78, 78), rgb(77, 77, 183), rgb(241, 241, 99)) ;
+    text-align: center;
+    color: aqua;
+}
+
+span{
+    color: white;
+    background-color: none;
+    font-size: 2.5rem;
+}
+
+button{
+    width: 150px;
+    height: 30px;
+    border-radius: 20px;
+    background: black;
+    font-size: 20px;
+    transition: 1s;
+}
+
+button:hover{
+    color: yellow;
+    cursor: pointer;
+}
